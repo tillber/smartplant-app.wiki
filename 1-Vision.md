@@ -1,8 +1,9 @@
 # Vision
 
 Här beskrivs beställarens (kundens) idé för produkten/tjänsten.
-En mer noggran beskrivning finns i ett Visionsdokument, se länk. Visionen följs upp med en kravbeskrivning, se länk.
+En mer noggrann beskrivning finns i ett Visionsdokument, se länk. Visionen följs upp med en kravbeskrivning, se länk.
 
 **VISION FRÅN BESTÄLLAREN**
+_Skapa en produkt som övervakar miljön som en växt befinner sig i. Hårdvaran som samlar in data från växtmiljön skall ladda upp detta i molnet för att sedan jämföra med data från SMHI API och ett _preset*_ för just den plantan. Detta för att optimera skötsel.
 
-_Skapa en simpel produkt som övervakar miljön som en växt befinner sig i och som sedan analyserar insamlad information för att beräkna optimal skötsel av växten ifråga. Hårdvaran som samlar in primärdata om växtmiljön skall ladda upp detta i molnet för att sedan kombinera med data från SMHI väder API för att beräkna optimal skötsel samt sedan informera slutanvändare om detta via internet baserade meddelanden._
+_*Preset_: Alla plantor trivs i olika miljöer (olika temperaturer och olika luftfuktighet, etc). Smart Plant har i sin databas förutbestämda värden för olika plantors favorit miljöer. 
