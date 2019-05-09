@@ -1,4 +1,4 @@
- # Welcome to the II1302-Group12-Smart-Plant wiki!
+ # Welcome to the II1302 group 12 'Smart Plant' wiki!
 
 - **Projektplanering** (Projektfaser/iterationer, roller/ansvar/arbetsfördelning) (Projektledare), se länk
 - **Vision** (Kund- & Kravansvarig), [se länk](https://github.com/felixstahl/II1302-Group12-Smart-Plant/wiki/1-Vision)
