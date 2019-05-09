@@ -1,7 +1,7 @@
 # Vision
 
 Här beskrivs beställarens (kundens) idé för produkten/tjänsten.
-En mer noggran beskrivning finns i ett Visions dokument, se länk. Visionen följs upp med en kravbeskrivning, se länk.
+En mer noggran beskrivning finns i ett Visionsdokument, se länk. Visionen följs upp med en kravbeskrivning, se länk.
 
 **VISION FRÅN BESTÄLLAREN**
 
